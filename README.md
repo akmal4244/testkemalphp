@@ -1,14 +1,5 @@
 # testkemalphp
 
-Repositori ujian dan sandbox pembangunan PHP - digunakan untuk eksperimen dan testing fungsi PHP.
+Repositori sandbox ujian pembangunan PHP.
 
-## Tujuan
-- Ujian fungsi PHP
-- Sandbox untuk eksperimen kod
-- Testing modul sebelum deploy ke sistem utama
-
-## Stack
-- PHP
-
-## Oleh
-Mohamad Nurakmal Ab Rasid | ICT Administrator, BPSM Kuala Lumpur
+> **Status: Diarkibkan (Julai 2026)** — sandbox latihan, tidak diselenggara lagi. Diarkibkan sebagai sebahagian penyusunan semula GitHub akmal4244.
